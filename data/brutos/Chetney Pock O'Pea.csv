@@ -1,0 +1,112 @@
+Level,Episode Leveled,Class Balance,Proficiency Bonus,Stats,ASI,AC,HP,Speed,Hybrid Transformation,Hemocraft Die,Blood Maledict,Blood Curse,Attacks,Sneak Attack,New Proficiencies,Other New Blood Hunter Features and Traits,Other New Rogue Features and Traits,Gnome Features and Traits,Notes
+4,007 (also first appearance),Blood Hunter 4,+2,"STR 17 (+3)
+DEX 14 (+2)
+CON 14 (+2)
+INT 15 (+2)
+WIS 13 (+1)
+CHA 10 (+0)","FEAT: Shadow Touched (Invisibility, Inflict Wounds, +1 to INT, WIS, or CHA)",18 (19 when transformed),38,25,1/short or long rest,1d4,1/short or long rest,1 (Blood Curse of the Marked),1/action,-,"‣ LANGUAGES: Common, Gnomish
+‣ SKILLS: Athletics, Deception, Insight, Investigation, Stealth
+‣ SAVING THROWS: Dexterity, Intelligence
+‣ TOOLS: Thieves' Tools, Alchemist's Supplies","‣ Hunter’s Bane
+‣ Crimson Rite (Rite of the Flame)
+‣ Fighting Style: Dueling
+‣ Heightened Senses (from Order of the Lycan subclass)
+‣ Feral Might (from subclass)
+‣ Resilient Hide (from subclass)
+Predatory Strikes (1d6) (from subclass)
+Bloodlust (from subclass)",-,"‣ Gnome Cunning
+‣ Darkvision
+‣ Natural Illusionist (Minor Illusion cantrip)
+‣ Speak with Small Beasts",
+5,012,Blood Hunter 5,+3,"STR 17 (+3)
+DEX 14 (+2)
+CON 14 (+2)
+INT 15 (+2)
+WIS 13 (+1)
+CHA 10 (+0)",-,18/19,46 (+8),25,1/rest,1d6,1/rest,1 (BC of the Marked),2/action (+1 due to Extra Attack),-,-,-,-,-,
+6,022,"Blood Hunter 5, Rogue 1",+3,"STR 17 (+3)
+DEX 14 (+2)
+CON 14 (+2)
+INT 15 (+2)
+WIS 13 (+1)
+CHA 10 (+0)",-,18/19,50 (+4),25,1/rest,1d6,1/rest,1 (BC of the Marked),2/action,1d6,"‣ LANGUAGES: add Thieves' Cant
+‣ SKILLS: gain Expertise in Stealth and Insight and add an additional skill proficiency (unknown)",-,-,-,
+7,032,"Blood Hunter 6, Rogue 1",+3,"STR 17 (+3)
+DEX 14 (+2)
+CON 14 (+2)
+INT 15 (+2)
+WIS 13 (+1)
+CHA 10 (+0)",-,18/19,58 (+8),25,1/rest,1d6,2/short or long rest,2 (Blood Curse of Bloated Agony; Blood Curse of the Marked),2/action,1d6,-,‣ Brand of Castigation,-,-,
+8,042,"Blood Hunter 7, Rogue 1",+3,"STR 17 (+3)
+DEX 14 (+2)
+CON 14 (+2)
+INT 15 (+2)
+WIS 13 (+1)
+CHA 10 (+0)",-,18/19,68 (+10),35 (+10 due to Stalker's Prowess),1/rest,1d6,2/rest,2 (BC of Bloated Agony; BC of the Marked),2/action,1d6,-,"‣ Stalker's Prowess (from subclass)
+‣ Improved Predatory Strikes  (Unarmed attack bonus +1) (from subclass)
+‣ Additional Crimson Rite (Rite of the Frozen; joins Rite of the Flame)",-,-,
+9,052,"Blood Hunter 8, Rogue 1",+4,"STR 18 (+4)
+DEX 14 (+2)
+CON 14 (+2)
+INT 16 (+3)
+WIS 13 (+1)
+CHA 10 (+0)","+1 to STR
++1 to INT",18/19,77 (+9),35,1/rest,1d6,2/rest,2 (BC of Bloated Agony; BC of the Marked),2/action,1d6,-,-,-,-,
+10,064,"Blood Hunter 9, Rogue 1",+4,"STR 18 (+4)
+DEX 14 (+2)
+CON 14 (+2)
+INT 16 (+3)
+WIS 13 (+1)
+CHA 10 (+0)",-,18/19,86 (+9),35,1/rest,1d6,2/rest,2 (BC of Bloated Agony; BC of the Marked),2/action,1d6,-,‣ Grim Psychometry,-,-,
+11,075,"Blood Hunter 10, Rogue 1",+4,"STR 18 (+4)
+DEX 14 (+2)
+CON 14 (+2)
+INT 16 (+3)
+WIS 13 (+1)
+CHA 10 (+0)",-,18/19,93 (+7),40 (+5 due to Dark Augmentation),1/rest,1d6,2/rest,3 (Blood Curse of Binding; Blood Curse of Bloated Agony; Blood Curse of the Marked),2/action,1d6,-,"‣ Dark Augmentation: +3 (Hemocraft Modifier) to STR, DEX, and CON saves",-,-,
+12,083,"Blood Hunter 11, Rogue 1",+4,"STR 18 (+4)
+DEX 14 (+2)
+CON 14 (+2)
+INT 16 (+3)
+WIS 13 (+1)
+CHA 10 (+0)",-,18/19,103 (+10),40,2/short or long rest,1d8,2/rest,3 (BC of Binding;  BC of Bloated Agony;  BC of the Marked),2/action,1d6,-,"‣ Advanced Transformation (from subclass)
+‣ Lycan Regeneration (from subclass)
+‣ Improved Predatory Strikes bonus increase (from subclass)
+‣ (See notes column regarding Crimson Rites)",-,-,"Chetney seems to use Rite of the Storm in C3E086 despite typical Blood Hunter rules not granting him a third Crimson Rite until level 14 in that class. He continues to use his other two Rites (Flame and Frozen), so it's possible that an additional homebrew feature granted him a third rite early."
+13,091,"Blood Hunter 12, Rogue 1",+5,"STR 18 (+4)
+DEX 14 (+2)
+CON 14 (+2)
+INT 16 (+3)
+WIS 14 (+2)
+CHA 10 (+0)","FEAT: Fey Touched (Misty Step, Bane, +1 to WIS)",18/19,108 (+5),40,2/rest,1d8,2/rest,3 (BC of Binding; BC of Bloated Agony; BC of the Marked),2/action,1d6,-,-,-,-,
+14,103,"Blood Hunter 13, Rogue 1",+5,"STR 18 (+4)
+DEX 14 (+2)
+CON 14 (+2)
+INT 16 (+3)
+WIS 14 (+2)
+CHA 10 (+0)",-,20/21 (+2 from Demonshell Armor as of Episode 103),120 (+12),40,2/rest,1d8,3/short or long rest,3 (BC of Binding; BC of Bloated Agony; BC of the Marked),2/action,1d6,-,‣ Brand of Tethering,-,-,
+15,111,"Blood Hunter 14, Rogue 1",+5,"STR 18 (+4)
+DEX 14 (+2)
+CON 14 (+2)
+INT 16 (+3)
+WIS 14 (+2)
+CHA 10 (+0)",-,20/21,128 (+8),40,2/rest,1d8,3/rest,4 (BC of Binding; BC of Bloated Agony; BC of the Marked; BC of the Muddled Mind),2/action,1d6,-,"‣ Hardened Soul
+‣ Additional Crimson Rite (Unknown; joins Rite of the Flame and Rite of the Frozen) (see notes column)",-,-,"Chetney seemed to use Rite of the Storm in C3E086 despite typical Blood Hunter rules not granting him a third Crimson Rite until level 14 in that class. It is unknown whether a homebrew feat gave him his third Rite early, or whether he also gained a fourth Rite at Blood Hunter level 14."
+16 (temporary),119,"Blood Hunter 15, Rogue 1",+5,"STR 18 (+4)
+DEX 14 (+2)
+CON 14 (+2)
+INT 16 (+3)
+WIS 14 (+2)
+CHA 10 (+0)",-,20/21,See Level 17,40,2/rest,1d8,3/rest,4 (BC of Binding; BC of Bloated Agony; BC of the Marked; BC of the Muddled Mind),2/action,1d6,-,‣ Brand of the Voracious,-,-,Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos
+17 (temporary),119,"Blood Hunter 16, Rogue 1",+6,"STR 18 (+4)
+DEX 14 (+2)
+CON 14 (+2)
+INT 16 (+3)
+WIS 14 (+2)
+CHA 10 (+0)",FEAT: Tough,20/21,"185 (+23, +34 additional from Tough)",40,2/rest,1d8,4/short or long rest,4 (BC of Binding; BC of Bloated Agony; BC of the Marked; BC of the Muddled Mind),2/action,1d6,-,,-,-,Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos
+16 (Tag Team at the Teeth),TTT-002,"Blood Hunter 15, Rogue 1",+5,"STR 18 (+4)
+ DEX 14 (+2)
+ CON 14 (+2)
+ INT 16 (+3)
+ WIS 14 (+2)
+ CHA 10 (+0)",-,20/21,Unknown,40,2/rest,1d8,3/short or long rest,4 (BC of Binding; BC of Bloated Agony; BC of the Marked; BC of the Muddled Mind),2/action,1d6,-,‣ Brand of the Voracious,-,-,"After Matron's boon ended, returned to Level 15 and re-leveled to 16"
