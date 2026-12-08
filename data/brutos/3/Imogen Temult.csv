@@ -1,0 +1,120 @@
+Level,Episode Leveled,Class Balance,Proficiency Bonus,Stats,ASI,AC,HP,Speed,Sorcery Points,Cantrips Known,Spells Known,Spell Slots,New Proficiencies,Other New Sorcerer Features and Traits,Human (Variant) Features and Traits,Notes
+3,001,Sorcerer 3,+2,"STR 8 (-1)
+DEX 15 (+2)
+CON 14 (+2)
+INT 11 (+0)
+WIS 13 (+1)
+CHA 18 (+4)",-,13,19,30,3,4,"4
+‣ SUBCLASS SPELLS: Shock Flare (Arms of Hadar), Dissonant Whispers, Mind Sliver, Calm Emotions, Detect Thoughts",4/2/0/0/0/0/0/0/0,"‣ LANGUAGES: Common, Marquesian, Dwarvish, Celestial, Primordial
+‣ SKILLS: Deception, Insight, Investigation, Survival, Animal Handling (see note)
+‣ SAVING THROWS: Constitution, Charisma","‣ Font of Magic
+‣ Flexible Casting
+‣ Telepathic Speech (from Aberrant Mind subclass)
+‣ Metamagic: Twinned Spell, Distant Spell","‣ FEAT: Telekinetic
+‣ Open Mind","Imogen's Animal Handling proficiency was confirmed in C3E108. As it cannot be attributed to any of her level ups, we can fairly safely guess that it was a starting proficiency. She also mentioned Dwarvish proficiency in C3E53, Celestial proficiency in C3E64, and Primordial proficiency in C3E117. It is likely that Dwarvish was a starting language she took as a human, and that Celestial and Primordial come from her Haunted One background (unconfirmed but likely given her proficiency in Investigation and Survival, two proficiencies that are unavailable to sorcerers and available in conjunction to very few backgrounds)."
+4,006,Sorcerer 4,+2,"STR 8 (-1)
+DEX 15 (+2)
+CON 14 (+2)
+INT 11 (+0)
+WIS 13 (+1)
+CHA 19 (+4)","FEAT: Fey Touched (Misty Step, Command, +1 to CHA)",13,23 (+4),30,4,5,5,"4/3/0/0/0/0/0/0/0
+and Misty Step and Commany 1x/long rest each",-,-,-,"An error was initially made on Imogen's character card here, conferring +1 to DEX instead of CHA (and thereby boosting AC to 14). This was corrected at level 7: Imogen's AC on the card was restored to 13 and her DEX was restored to 15. However, the error was reintroduced at level 8 when Imogen's DEX was once again listed as 16. This was finally resolved when she took a feat conferring +1 to DEX at level 12, bringing her true DEX score up to 16 to match her card."
+5,012,Sorcerer 5,+3,"STR 8 (-1)
+DEX 15 (+2)
+CON 14 (+2)
+INT 11 (+0)
+WIS 13 (+1)
+CHA 19 (+4)",-,13,31 (+8),30,5,5,"6
+‣ SUBCLASS SPELLS ADDED: Seething Storm (Hunger of Hadar), Sending","4/3/2/0/0/0/0/0/0
+and Misty Step and Command 1x/long rest each",-,-,-,See note on level 4
+6,022,Sorcerer 6,+3,"STR 8 (-1)
+DEX 15 (+2)
+CON 14 (+2)
+INT 11 (+0)
+WIS 13 (+1)
+CHA 19 (+4)",-,13,38 (+7),30,6,5,7,"4/3/3/0/0/0/0/0/0
+and Misty Step and Command 1x/long rest each",-,"‣ Psionic Sorcery (from subclass)
+‣ Psychic Defenses (from subclass)",-,See note on level 4
+7,032,Sorcerer 7,+3,"STR 8 (-1)
+DEX 15 (+2)
+CON 14 (+2)
+INT 11 (+0)
+WIS 13 (+1)
+CHA 19 (+4)",-,13,44 (+6),30,7,5,"8
+‣ SUBCLASS SPELLS ADDED: Hungry Torrent (Evard's Black Tentacles), Summon Crimson Shade (Summon Aberration)","4/3/3/1/0/0/0/0/0
+and Misty Step and Command 1x/long rest each",-,-,-,See note on level 4
+8,042,Sorcerer 8,+3,"STR 8 (-1)
+DEX 15 (+2)
+CON 14 (+2)
+INT 11 (+0)
+WIS 13 (+1)
+CHA 20 (+5)","FEAT: Shadow Touched (Invisiblity, Inflict Wounds, +1 to CHA)",13,51 (+7),30,8,5,9,"4/3/3/2/0/0/0/0/0
+and Misty Step, Command, Invisibility, Inflict Wounds 1x/long rest each
+",-,-,-,See note on level 4
+9,052,Sorcerer 9,+4,"STR 8 (-1)
+DEX 15 (+2)
+CON 14 (+2)
+INT 11 (+0)
+WIS 13 (+1)
+CHA 20 (+5)",-,13,58 (+7),30,9,5,"10
+‣ SUBCLASS SPELLS ADDED: Rary's Telepathic Bond, Telekinesis","4/3/3/3/1/0/0/0/0
+and Misty Step, Command, Invisibility, Inflict Wounds 1x/long rest each",-,-,-,See note on level 4
+10,064,Sorcerer 10,+4,"STR 8 (-1)
+DEX 15 (+2)
+CON 14 (+2)
+INT 11 (+0)
+WIS 13 (+1)
+CHA 20 (+5)",-,13,63 (+5),30,10,6,11,"4/3/3/3/2/0/0/0/0
+and Misty Step, Command, Invisibility, Inflict Wounds 1x/long rest each",-,"‣ Metamagic: Twinned Spell, Distant Spell, Quickened Spell",-,See note on level 4
+11,074,Sorcerer 11,+4,"STR 8 (-1)
+DEX 15 (+2)
+CON 14 (+2)
+INT 11 (+0)
+WIS 13 (+1)
+CHA 20 (+5)",-,13,70 (+7),30,11,6,12,"4/3/3/3/2/1/0/0/0
+and Misty Step, Command, Invisibility, Inflict Wounds 1x/long rest each",-,-,-,See note on level 4
+12,083,Sorcerer 12,+4,"STR 8 (-1)
+DEX 16 (+3)
+CON 14 (+2)
+INT 11 (+0)
+WIS 13 (+1)
+CHA 20 (+5)","FEAT: Skill Expert (Persuasion proficiency, Persuasion expertise, +1 to DEX)",14,76 (+6),30,12,6,12,"4/3/3/3/2/1/0/0/0
+and Misty Step, Command, Invisibility, Inflict Wounds 1x/long rest each",SKILLS: gain Proficiency and Expertise in Persuasion,-,‣ Unnamed Ruidusborn feat: spell slot/sorcery point exchange with other Ruidusborn,-
+13,091,Sorcerer 13,+5,"STR 8 (-1)
+DEX 16 (+3)
+CON 14 (+2)
+INT 11 (+0)
+WIS 13 (+1)
+CHA 20 (+5)",-,14/17 (+3 from Robe of the Midnight Rune as of C3E95),83 (+7),30,13,6,13,"4/3/3/3/2/1/1/0/0
+and Misty Step, Command, Invisibility, Inflict Wounds 1x/long rest each",-,-,-,-
+14,103,Sorcerer 14,+5,"STR 8 (-1)
+DEX 16 (+3)
+CON 14 (+2)
+INT 11 (+0)
+WIS 13 (+1)
+CHA 20 (+5)",-,17/19 (+2 from Ring of Remembrance as of C3E108),87 (+4),30,14,6,13,"4/3/3/3/2/1/1/0/0
+and Misty Step, Command, Invisibility, Inflict Wounds 1x/long rest each",-,‣ Revelation in  Flesh (from subclass),-,-
+15,111,Sorcerer 15,+5,"STR 8 (-1)
+DEX 16 (+3)
+CON 14 (+2)
+INT 11 (+0)
+WIS 13 (+1)
+CHA 20 (+5)",-,19,92 (+5),30,15,6,14,"4/3/3/3/2/1/1/1/0
+and Misty Step, Command, Invisibility, Inflict Wounds 1x/long rest each",-,-,-,-
+16 (temporary),119,Sorcerer 16,+5,"STR 8 (-1)
+DEX 16 (+3)
+CON 14 (+2)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 20 (+5)","+1 to WIS
++1 to INT",19,See Level 17,30,16,6,14,"4/3/3/3/2/1/1/1/0
+and Misty Step, Command, Invisibility, Inflict Wounds 1x/long rest each",-,-,-,Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos
+17 (temporary),119,Sorcerer 17,+6,"STR 8 (-1)
+DEX 16 (+3)
+CON 14 (+2)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 20 (+5)",-,19,106 (+14),30,17,6,15,"4/3/3/3/2/1/1/1/1
+and Misty Step, Command, Invisibility, Inflict Wounds 1x/long rest each",-,"‣ Metamagic: Twinned Spell, Distant Spell, Quickened Spell, Transmuted Spell",-,Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos
+16 (Tag Team at the Teeth),TTT-002,Sorcerer 16,+5,Unknown due to unknown feat or ASI,Unknown,Likely 19,Unknown,30,16,6,14,"4/3/3/3/2/1/1/1/0
+and Misty Step, Command, Invisibility, Inflict Wounds 1x/long rest each",-,-,-,"After Matron's boon ended, returned to Level 15 and re-leveled to 16"

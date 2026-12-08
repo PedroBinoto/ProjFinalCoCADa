@@ -1,0 +1,37 @@
+Level,Episode Leveled,Class Balance,Proficiency Bonus,Stats,AC,HP,Speed
+10,9,Barbarian 10,+4,"STR 19 (+4)
+DEX 15 (+2)
+CON 20 (+5)
+INT 6 (-2)
+WIS 10 (0)
+CHA 13 (+1)",19,116,50
+11,18,Barbarian 11,+4,"STR 19 (+4)
+DEX 15 (+2)
+CON 20 (+5)
+INT 6 (-2)
+WIS 10 (0)
+CHA 13 (+1)",19,145,50
+12,28,Barbarian 12,+4,"STR 19 (+4)
+DEX 15 (+2)
+CON 20 (+5)
+INT 6 (-2)
+WIS 10 (0)
+CHA 13 (+1)",19,163,50
+13,40,Barbarian 13,+5,"STR 19 (+4)
+DEX 15 (+2)
+CON 20 (+5)
+INT 6 (-2)
+WIS 10 (0)
+CHA 13 (+1)",19,180,50
+14,55,Barbarian 14,+5,"STR 24 (+7)
+DEX 15 (+2)
+CON 20 (+5)
+INT 6 (-2)
+WIS 10 (0)
+CHA 13 (+1)",19,193,50
+15,67,Barbarian 15,+5,"STR 24 (+7)
+DEX 15 (+2)
+CON 20 (+5)
+INT 6 (-2)
+WIS 10 (0)
+CHA 13 (+1)",19,206,50

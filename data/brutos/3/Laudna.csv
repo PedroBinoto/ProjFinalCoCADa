@@ -1,0 +1,156 @@
+Level,Episode Leveled,Class Balance,Proficiency Bonus,Stats,ASI,AC,HP,Speed,Sorcery Points,Cantrips Known,Spells Known,Spell Slots,Eldritch Invocations,New Proficiencies,Other New Sorcerer Features and Traits,Other New Warlock Features and Traits,Hollow One Features and Traits,Human (Variant) Features and Traits,Notes
+3,001,"Sorcerer 1, Warlock 2",+2,"STR 5 (-3)
+DEX 14 (+2)
+CON 15 (+2)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 16 (+3)",-,13,23,30,0,"Warlock: 2
+Sorcerer: 4
+Additional: 1 (from Spell Sniper; can be from any full caster's spell list)","Warlock: 3
+Sorcerer: 2
+‣ WARLOCK SUBCLASS SPELLS: Bane, False Life",4/0/0/0/0/0/0/0/0,"‣ Agonizing Blast, Eyes of the Rune Keeper","‣ LANGUAGES: Common, Undercommon, Shadowcant
+‣ SKILLS: Arcana, Intimidation, Perception, Stealth, Sleight of Hand
+‣ SAVING THROWS: Wisdom, Charisma
+‣ TOOLS: Disguise Kit, Thieves' Tools","‣ Eyes of the Dark (from Shadow Magic subclass)
+‣ Strength of the Grave (from subclass)",Form of Dread (from Undead Patron subclass),"‣ Ageless
+‣ Cling to Life
+‣ Revenance
+‣ Unsettling Presence",‣ FEAT: Spell Sniper,"Marisha mentions in C3E111 that Laudna has the Urchin background. Therefore, we can presume she has proficiency in Sleight of Hand, Disguise Kit, and Thieves' Tools, as well as in Stealth, which was previously confirmed. She mentions Shadowcant proficiency in C3E062, which is not attributable to any level ups and so is likely something she started with."
+4,006,"Sorcerer 2, Warlock 2",+2,"STR 5 (-3)
+DEX 14 (+2)
+CON 15 (+2)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 16 (+3)",-,13,27 (+4),30,2,"Warlock: 2
+Sorcerer: 4
+Additional: 1","Warlock: 3
+Sorcerer: 3",5/0/0/0/0/0/0/0/0,"‣ Agonizing Blast, Eyes of the Rune Keeper",-,"‣ Font of Magic
+‣ Flexible Casting",-,-,-,-
+5,012,"Sorcerer 3, Warlock 2",+3,"STR 5 (-3)
+DEX 14 (+2)
+CON 15 (+2)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 16 (+3)",-,13,34 (+7),30,3,"Warlock: 2
+Sorcerer: 4
+Additional: 1","Warlock: 3
+Sorcerer: 4",6/2/0/0/0/0/0/0/0,"‣ Agonizing Blast, Eyes of the Rune Keeper",-,"‣ Metamagic: Quicked Spell, Twinned Spell",-,-,-,-
+6,022,"Sorcerer 4, Warlock 2",+3,"STR 5 (-3)
+DEX 14 (+2)
+CON 15 (+2)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 18 (+4)",+2 to CHA,13,42 (+8),30,4,"Warlock: 2
+Sorcerer: 5
+Additional: 1","Warlock: 3
+Sorcerer: 5",6/3/0/0/0/0/0/0/0,"‣ Agonizing Blast, Eyes of the Rune Keeper",-,-,-,-,-,-
+7,032,"Sorcerer 4, Warlock 3",+3,"STR 5 (-3)
+DEX 14 (+2)
+CON 15 (+2)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 18 (+4)",-,13,48 (+6),30,-,"Warlock: 2
+Sorcerer: 5
+Additional: 1","Warlock: 4
+Sorcerer: 5
+‣ WARLOCK SUBCLASS SPELLS ADDED: Blindness/Deafness, Phantasmal Force","4/5/0/0/0/0/0/0/0
+(Warlock slots are now 2nd level)","‣ Agonizing Blast, Gift of the Ever-Living Ones",-,-,‣ Pact of the Chain,-,-,-
+8,042,"Sorcerer 5, Warlock 3",+3,"STR 5 (-3)
+DEX 14 (+2)
+CON 15 (+2) / CON 19 (+4)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 18 (+4)",+4 to CON (Amulet of Health) as of C3E049,13,"55/71 (+7, with an additional +16 from the Amulet of Health as of C3E049)",30,5,"Warlock: 2
+Sorcerer: 5
+Additional: 1","Warlock: 4
+Sorcerer: 6",4/5/2/0/0/0/0/0/0,"‣ Agonizing Blast, Gift of the Ever-Living Ones",-,-,-,-,-,-
+9,052,"Sorcerer 6, Warlock 3",+4,"STR 5 (-3)
+DEX 14 (+2)
+CON 19 (+4)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 18 (+4)",-,14 (+1 likely from Ring of Protection),80 (+9),30,6,"Warlock: 2
+Sorcerer: 5
+Additional: 1","Warlock: 4
+Sorcerer: 7",4/5/3/0/0/0/0/0/0,"‣ Agonizing Blast, Gift of the Ever-Living Ones",-,‣ Hound of Ill Omen (from subclass),-,-,-,-
+10,064,"Sorcerer 7, Warlock 3",+4,"STR 5 (-3)
+DEX 14 (+2)
+CON 19 (+4)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 18 (+4)",-,14,89 (+9),30,7,"Warlock: 2
+Sorcerer: 5
+Additional: 1","Warlock: 4
+Sorcerer: 8",4/5/3/1/0/0/0/0/0,"‣ Agonizing Blast, Gift of the Ever-Living Ones",-,-,-,-,-,-
+11,074,"Sorcerer 8, Warlock 3",+4,"STR 5 (-3)
+DEX 14 (+2)
+CON 19 (+4)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 20 (+5)",+2 to CHA,14,98 (+9),30,8,"Warlock: 2
+Sorcerer: 5
+Additional: 1","Warlock: 4
+Sorcerer: 9",4/5/3/2/0/0/0/0/0,"‣ Agonizing Blast, Eyes of the Rune Keeper",-,-,-,-,-,"Typically, eldritch invocations can only be changed out when a character gains a level in Warlock. It seems that a house rule may be in play here to allow the return to Eyes of the Runekeeper despite this being a sorcerer level gain."
+12,083,"Sorcerer 9, Warlock 3",+4,"STR 5 (-3)
+DEX 14 (+2)
+CON 19 (+4)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 20 (+5)",-,14,"107/109 (+9, with an additional +2 from absorbing the Ring of Life Awareness in C3E086)",30,9,"Warlock: 2
+Sorcerer: 5
+Additional: 1","Warlock: 4
+Sorcerer: 10",4/5/3/3/1/0/0/0/0,"‣ Agonizing Blast, Eyes of the Rune Keeper",-,-,-,-,-,-
+13,091,"Sorcerer 10, Warlock 3",+5,"STR 5 (-3)
+DEX 14 (+2)
+CON 19 (+4)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 20 (+5)",-,14,117 (+10),30,10,"Warlock: 2
+Sorcerer: 6
+Additional: 1","Warlock: 4
+Sorcerer: 11",4/5/3/3/2/0/0/0/0,"‣ Agonizing Blast, Eyes of the Rune Keeper",-,"‣ Metamagic: Quicked Spell, Twinned Spell, Empowered Spell",-,-,-,-
+14,103,"Sorcerer 11, Warlock 3",+5,"STR 5 (-3)
+DEX 14 (+2)
+CON 19 (+4)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 20 (+5)",-,14,126 (+9),30,11,"Warlock: 2
+Sorcerer: 6
+Additional: 1","Warlock: 4
+Sorcerer: 12",4/5/3/3/2/1/0/0/0,"‣ Agonizing Blast, Eyes of the Rune Keeper",-,-,-,-,-,-
+15,111,"Sorcerer 12, Warlock 3",+5,"STR 5 (-3)
+DEX 16 (+3)
+CON 19 (+4)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 20 (+5)",+2 to DEX,15 (+1 from DEX increase),132 (+6),30,12,"Warlock: 2
+Sorcerer: 6
+Additional: 1","Warlock: 4
+Sorcerer: 12",4/5/3/3/2/1/0/0/0,"‣ Agonizing Blast, Eyes of the Rune Keeper",-,-,-,-,-,-
+16 (temporary),119,"Sorcerer 13, Warlock 3",+5,"STR 5 (-3)
+DEX 16 (+3)
+CON 19 (+4)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 20 (+5)",-,15,See Level 17,30,13,"Warlock: 2
+Sorcerer: 6
+Additional: 1","Warlock: 4
+Sorcerer: 13",4/5/3/3/2/1/1/0/0,"‣ Agonizing Blast, Eyes of the Rune Keeper",-,-,-,-,-,Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos
+17 (temporary),119,"Sorcerer 14, Warlock 3",+6,"STR 5 (-3)
+DEX 16 (+3)
+CON 19 (+4)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 20 (+5)",-,15,"153 (+16 from level up, +5 from unknown, possibly Form of Dread temporary HP for a true total HP of 148)",30,14,"Warlock: 2
+Sorcerer: 6
+Additional: 1","Warlock: 4
+Sorcerer: 13",4/5/3/3/2/1/1/0/0,"‣ Agonizing Blast, Eyes of the Rune Keeper",-,‣ Shadow Walk (from subclass),-,-,-,Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos
+16 (Tag Team at the Teeth),TTT-002,"Sorcerer 13, Warlock 3",+5,"STR 5 (-3)
+DEX 16 (+3)
+CON 19 (+4)
+INT 12 (+1)
+WIS 14 (+2)
+CHA 20 (+5)",-,15,Unknown,30,13,"Warlock: 2
+Sorcerer: 6
+Additional: 1","Warlock: 4
+Sorcerer: 13",4/5/3/3/2/1/1/0/0,"‣ Agonizing Blast, Eyes of the Rune Keeper",-,-,-,-,-,"After Matron's boon ended, returned to Level 15 and re-leveled to 16"

@@ -1,0 +1,37 @@
+Level,Episode Leveled,Class Balance,Proficiency Bonus,Stats,AC,HP,Speed
+10,9,Rogue 10,+4,"STR 14 (+2)
+DEX 20 (+5)
+CON 10 (0)
+INT 16 (+3)
+WIS 14 (+2)
+CHA 14 (+2)",17,66,30
+11,18,Rogue 11,+4,"STR 14 (+2)
+DEX 20 (+5)
+CON 10 (0)
+INT 16 (+3)
+WIS 14 (+2)
+CHA 14 (+2)",17,73,30
+12,28,Rogue 12,+4,"STR 14 (+2)
+DEX 20 (+5)
+CON 10 (0)
+INT 16 (+3)
+WIS 14 (+2)
+CHA 14 (+2)",17,81,30
+13,40,Rogue 13,+5,"STR 14 (+2)
+DEX 20 (+5)
+CON 10 (0)
+INT 16 (+3)
+WIS 14 (+2)
+CHA 14 (+2)",17,86,30
+14,55,"Rogue 13, Paladin 1",+5,"STR 14 (+2)
+DEX 20 (+5)
+CON 10 (0)
+INT 16 (+3)
+WIS 14 (+2)
+CHA 14 (+2)",17,91,30
+15,67,"Rogue 13, Paladin 2",+5,"STR 14 (+2)
+DEX 20 (+5)
+CON 10 (0)
+INT 16 (+3)
+WIS 14 (+2)
+CHA 14 (+2)",17,99,30

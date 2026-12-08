@@ -1,0 +1,52 @@
+Level,Episode Leveled,Class Balance,Proficiency Bonus,Stats,ASI,AC,HP,Speed,Bardic Inspiration,Song of Rest,Cantrips Known,Spells Known,Spell Slots,Lay on Hands,New Proficiencies,Attacks,Other New Paladin Features and Traits,Other New Bard Features and Traits,Minotaur Features and Traits,Notes
+14,098 (also first appearance),"Paladin 11, Bard 3",+5,"STR 20 (+5)
+DEX 12 (+1)
+CON 14 (+2)
+INT 12 (+1)
+WIS 8 (-1)
+CHA 19 (+4)",-,"18/20/22(+2 as of C2E103, unclear origin; additional +2 from Truthbearer armor as of C2E106)",114,30,1d6,1d6,2 (Bard),6 (Bard spells; Paladin spells are prepared daily),"4/3/3/2/0/0/0/0/0 (see note)
+‣ PALADIN SUBCLASS SPELLS: Ensnaring Strike, Speak with Animals, Moonbeam, Misty Step, Plant Growth, Protection from Energy",55 HP / 85 HP (+30 from Truthbearer armor),"SKILLS: Religion, Persuasion (Expertise), Deception (Expertise), others unknown
+‣ SAVING THROWS: Wisdom, Charisma",2/action,"‣ Divine Sense
+‣ Divine Smite
+‣ Fighting Style (Unknown)
+‣ Divine Health
+‣ Sacred Oath Features (Oath of the Ancients)
+‣ Aura of Protection
+‣ Aura of Warding (from subclass)
+‣ Aura of Courage
+‣ Improved Divine Smite","‣ Jack of All Trades
+‣ Sorrowful Fate (from College of Tragedy subclass)
+‣ Poetry in Misery (College of Tragedy)","‣ Goring Rush
+‣ Hammering Horns
+‣ Labyrinthine Recall",Maximum Bard spell level is 2nd; maximum Paladin spell level is 3rd; maximum slot level is 4th (upcasts permitted)
+15,111,"Paladin 12, Bard 3",+5,"STR 20 (+5)
+DEX 12 (+1)
+CON 14 (+2)
+INT 12 (+1)
+WIS 8 (-1)
+CHA 19 (+4)",Feat: Tough OR unknown (see note),22,118 (+4),30,1d6,1d6,2 (Bard),6 (Bard spells; Paladin spells are prepared daily),4/3/3/3/1/0/0/0/0 (see note),90 HP,-,2/action,-,-,-,"‣ Braius's Paladin 12 feat remains unconfirmed, but his hit points increased by a number consistent with Tough at Temporary Level 16/17 when he took Paladin 13 and 14. Although Sam posted on Bluesky on 1/22/25 that this was a player error, it currently seems possible that Tough was his Paladin 12 feat that he hadn't yet selected in D&D Beyond.
+‣ Maximum Bard spell level is 2nd; maximum Paladin spell level is 3rd; maximum slot level increases to 5th (upcasts permitted)"
+16 (temporary),119,"Paladin 13, Bard 3",+5,"STR 20 (+5)
+DEX 12 (+1)
+CON 14 (+2)
+INT 12 (+1)
+WIS 8 (-1)
+CHA 19 (+4)",Feat: Tough (see note),22,See Level 17,30,1d6,1d6,2 (Bard),6 (Bard spells; Paladin spells are prepared daily),"4/3/3/3/1/0/0/0/0 (see note)
+‣ PALADIN SUBCLASS SPELLS ADDED: Ice Storm, Stoneskin",95 HP,-,2/action,-,-,-,"‣ Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos.
+‣ See note for previous level: Tough is either Braius's Paladin 12 feat applied one level late, or an extra feat accidentally taken at overall Level 16 as opposed to at Paladin 16.
+‣ Maximum Bard spell level is 2nd; maximum Paladin spell level increases to 4th; maximum slot level is 5th (upcasts permitted)"
+17 (temporary),119,"Paladin 14, Bard 3",+6,"STR 20 (+5)
+DEX 12 (+1)
+CON 14 (+2)
+INT 12 (+1)
+WIS 8 (-1)
+CHA 19 (+4)",-,22,"167 (+15, +34 additional from Tough)",30,1d6,1d6,2 (Bard),6 (Bard spells; Paladin spells are prepared daily),4/3/3/3/2/0/0/0/0 (see note),100 HP,-,2/action,‣ Cleansing Touch,-,-,"‣  Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos.
+‣  Maximum Bard spell level is 3rd; maximum Paladin spell level is 4th; maximum slot level is 5th (upcasts permitted)"
+16 (Tag Team at the Teeth),TTT-002,"Paladin 13, Bard 3",+5,"STR 20 (+5)
+ DEX 12 (+1)
+ CON 14 (+2)
+ INT 12 (+1)
+ WIS 8 (-1)
+ CHA 19 (+4)",-,22,Unknown,30,1d6,1d6,2 (Bard) or 3 if level is in Bard,6 (Bard spells; Paladin spells are prepared daily),"4/3/3/3/1/0/0/0/0 (see note)
+ ‣ PALADIN SUBCLASS SPELLS ADDED: Ice Storm, Stoneskin",95 HP,-,2/action,-,-,-,"‣ After Matron's boon ended, returned to Level 15 and re-leveled to 16.
+ ‣ Maximum Bard spell level is 2nd; maximum Paladin spell level increases to 4th; maximum slot level is 5th (upcasts permitted)"

@@ -1,0 +1,81 @@
+Level,Episode Leveled,Class Balance,Proficiency Bonus,Stats,ASI,AC,HP,Speed,Bardic Inspiration,Song of Rest,Cantrips Known,Spells Known,Spell Slots,Attacks,New Proficiencies,Other New Bard Features and Traits,Air Genasi Features and Traits,Other Features and Traits,Notes
+3,001,Bard 3,+2,"STR 17 (+3)
+DEX 16 (+3)
+CON 17 (+3)
+INT 12 (+1)
+WIS 9 (-1)
+CHA 16 (+3)",-,15,24,30,1d6,1d6,3 (including Shocking Grasp from Mingle with the Wind),"7 (including Feather Fall from Mingle with the Wind, 1x/long rest)",4/2/0/0/0/0/0/0/0,1/action,"‣ LANGUAGES: Common, Primordial, Marquesian
+‣ SKILLS: Athletics (Expertise), Acrobatics, Deception, Performance (Expertise), Persuasion, Sleight of Hand
+‣ SAVING THROWS: Dexterity, Charisma
+‣ TOOLS: Lute, Flute","‣ Ritual Caster
+‣ Jack of All Trades
+‣ Fighting Style: Two-Weapon Fighting (from College of Swords subclass)
+‣ Blade Flourish (from subclass)","‣ Unending Breath
+‣ Mingle with the Wind
+‣ Lightning Resistance","‣ Limited Blindsight (homebrew in ExU, not clear if also extant for C3)",Dorian's background is Entertainer. This is mentioned by Robbie in C3E110.
+4,006,Bard 4,+2,"STR 17 (+3)
+DEX 16 (+3)
+CON 17 (+3)
+INT 12 (+1)
+WIS 9 (-1)
+CHA 16 (+3)","FEAT: Magic Initiate - Sorcerer (Chromatic Orb, two cantrips)",15,32 (+8),30,1d6,1d6,6 (+2 from Magic Initiate),8,4/3/0/0/0/0/0/0/0,1/action,-,-,-,-,
+5,012,Bard 5,+3,"STR 17 (+3)
+DEX 16 (+3)
+CON 17 (+3)
+INT 12 (+1)
+WIS 9 (-1)
+CHA 16 (+3)",-,15,42 (+10),30,1d8,1d6,6,"10 (including Levitate from Mingle with the Wind, 1x/long rest)",4/3/2/0/0/0/0/0/0,1/action,-,‣ Font of Inspiration,-,-,
+6,ExU Kymal,Bard 6,+3,"STR 17 (+3)
+DEX 16 (+3)
+CON 17 (+3)
+INT 12 (+1)
+WIS 9 (-1)
+CHA 16 (+3)",-,15,51 (+9),30,1d8,1d6,6,11,4/3/3/0/0/0/0/0/0,2/action,-,‣ Countercharm,-,-,
+7,Not seen,Bard 7,+3,"STR 17 (+3)
+DEX 16 (+3)
+CON 17 (+3)
+INT 12 (+1)
+WIS 9 (-1)
+CHA 16 (+3)",-,15,Unknown,30,1d8,1d6,6,12,4/3/3/1/0/0/0/0/0,2/action,-,-,-,-,
+8,Not seen,Bard 8,+3,Unknown,"Unknown (+2 to DEX either here, at level 12, or across both due to feats)",Unknown,Unknown,30,1d8,1d6,6,13,4/3/3/2/0/0/0/0/0,2/action,-,-,-,-,
+9,Not seen,Bard 9,+4,Unknown,-,Unknown,Unknown,30,1d8,1d8,6,14,4/3/3/3/1/0/0/0/0,2/action,Skills: Gain expertise in two unknown skills,-,-,-,
+10,Not seen,Bard 10,+4,Unknown,-,Unknown,Unknown,30,1d10,1d8,7,"18 (+2 from level up, +2 from Magical Secrets)",4/3/3/3/2/0/0/0/0,2/action,-,‣ Magical Secrets,-,-,
+11,Not seen,Bard 11,+4,Unknown,-,Unknown,Unknown,30,1d10,1d8,7,19,4/3/3/3/2/1/0/0/0,2/action,-,-,-,-,
+12,Not seen,Bard 12,+4,"STR 17 (+3)
+DEX 18 (+4)
+CON 17 (+3)
+INT 12 (+1)
+WIS 9 (-1)
+CHA 16 (+3)","Unknown (+2 to DEX either here, at level 8, or across both due to feats)",Unknown,Unknown,30,1d10,1d10,7,19,4/3/3/3/2/1/0/0/0,2/action,-,-,-,-,
+13,92,Bard 13,+5,"STR 17 (+3)
+DEX 18 (+4)
+CON 17 (+3)
+INT 12 (+1)
+WIS 9 (-1)
+CHA 16 (+3)",-,"17 (+1 from DEX, +1 from unknown)",112,30,1d10,1d10,7,20,4/3/3/3/2/1/1/0/0,2/action,-,-,-,-,
+14,103,Bard 14,+5,"STR 17 (+3)
+DEX 18 (+4)
+CON 17 (+3)
+INT 12 (+1)
+WIS 9 (-1)
+CHA 16 (+3)",-,17,"123/128 (+11, with an additional +5 from absorbing the Harp of Valor in C3E109)",30,1d10,1d10,7,22,4/3/3/3/2/1/1/0/0,2/action,Permanent advantage on Performance checks as of C3E109 from absorbing the Harp of Valor,"‣ Master's Flourish (from subclass)
+‣ Magical Secrets",-,-,
+15,111,Bard 15,+5,"STR 17 (+3)
+DEX 18 (+4)
+CON 17 (+3)
+INT 12 (+1)
+WIS 9 (-1)
+CHA 16 (+3)",-,17,138 (+10),30,1d12,1d10,7,23,4/3/3/3/2/1/1/1/0,2/action,-,-,-,-,
+16 (temporary),119,Bard 16,+5,"STR 17 (+3)
+DEX 18 (+4)
+CON 18 (+4)
+INT 12 (+1)
+WIS 9 (-1)
+CHA 17 (+3)","+1 to CON
++1 to CHA",17,See Level 17,30,1d12,1d10,7,23,4/3/3/3/2/1/1/1/0,2/action,-,-,-,-,Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos
+17 (temporary),119,Bard 17,+6,"STR 17 (+3)
+DEX 18 (+4)
+CON 18 (+4)
+INT 12 (+1)
+WIS 9 (-1)
+CHA 17 (+3)",-,17,176 (+38),30,1d12,1d12,7,24,4/3/3/3/2/1/1/1/1,2/action,-,-,-,-,Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos

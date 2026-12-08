@@ -1,0 +1,144 @@
+Level,Episode Leveled,Class Balance,Proficiency Bonus,Stats,ASI,AC,HP,Speed,Wild Shape,Cantrips Known,Spell Slots,Arcane Trickster Spells Known,Sneak Attack,New Proficiencies,Other New Rogue Features and Traits,Other New Druid Features and Traits,Faun (Satyr) Features and Traits,Other New Features,Notes
+3,001,Druid 3,+2,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 17 (+3)
+CHA 15 (+2)",-,17,24,35,"‣ Max CR 1/4
+‣ No flying or swimming speed",2,"4/2/0/0/0/0/0/0/0
+‣ SUBCLASS SPELLS: Flaming Sphere, Scorching Ray, Burning Hands, Cure Wounds",-,-,"‣ LANGUAGES: Common, Infernal, Sylvan, Druidic
+‣ SKILLS: Insight, Medicine, Perception, Performance, Persuasion, Survival
+‣ SAVING THROWS: Intelligence, Wisdom
+‣ TOOLS: Herbalism kit, dulcimer",-,"‣ Summon Wildfire Spirit (from Circle of Wildfire subclass)
+‣ Ritual Casting","‣ Magic Resistance
+‣ Mirthful Leaps
+‣ Reveler
+‣ Ram",-,-
+4,006,Druid 4,+2,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 18 (+4)
+CHA 16 (+3)","+1 to WIS
++1 to CHA",17,33 (+9),35,"‣ Max CR 1/2
+‣ Swimming speed allowed",3,4/3/0/0/0/0/0/0/0,-,-,-,-,-,-,-,-
+5,012,Druid 5,+3,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 18 (+4)
+CHA 16 (+3)",-,17,41 (+8),35,"‣ Max CR 1/2
+‣ Swimming speed allowed",3,"4/3/2/0/0/0/0/0/0
+‣ SUBCLASS SPELLS ADDED: Plant Growth, Revivify",-,-,-,-,-,-,-,-
+6,022,"Druid 5, Rogue 1",+3,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 18 (+4)
+CHA 16 (+3)",-,17,46 (+5),35,"‣ Max CR 1/2
+‣ Swimming speed allowed",3,-,-,1d6,"‣ LANGUAGES: add Thieves' Cant
+‣ SKILLS: gain Expertise in Persuasion and Insight and add a skill proficiency in Sleight of Hand
+‣ TOOLS: add Thieves' Tools",-,-,-,-,-
+7,032,"Druid 6, Rogue 1",+3,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 18 (+4)
+CHA 16 (+3)",-,17,50 (+4),35,"‣ Max CR 1/2
+‣ Swimming speed allowed",3,4/3/3/0/0/0/0/0/0,-,1d6,-,-,‣ Enhanced Bond (from subclass),-,-,-
+8,042,"Druid 7, Rogue 1",+3,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 18 (+4)
+CHA 16 (+3)",-,17,56 (+6),35,"‣ Max CR 1/2
+‣ Swimming speed allowed",3,"4/3/3/1/0/0/0/0/0
++ Armor of Agathys (2nd level) 1x/day (due to Gloomscale Breastplate)
+‣ SUBCLASS SPELLS ADDED: Aura of Life, Fire Shield",-,1d6,-,-,-,-,-,-
+9,052,"Druid 8, Rogue 1",+4,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",+2 to WIS,17,63 (+7),35,"‣ Max CR 1
+‣ Flying and swimming speed allowed",3,"4/3/3/2/0/0/0/0/0
+and Armor of Agathys (2nd level) 1x/day",-,1d6,-,,-,-,-,-
+10,064,"Druid 9, Rogue 1",+4,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",-,17,71 (+8),35,"‣ Max CR 1
+‣ Flying and swimming speed allowed",3,"4/3/3/3/1/0/0/0/0
+and Armor of Agathys (2nd level) 1x/day
+‣ SUBCLASS SPELLS ADDED: Flame Strike, Mass Cure Wounds",-,1d6,-,,-,-,-,-
+11,074,"Druid 9, Rogue 2",+4,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",-,17,75 (+4),35,"‣ Max CR 1
+‣ Flying and swimming speed allowed",3,"4/3/3/3/1/0/0/0/0
+and Armor of Agathys (2nd level) 1x/day
+‣ SUBCLASS SPELLS ADDED: Flame Strike, Mass Cure Wounds",-,1d6,-,‣ Cunning Action,-,-,"‣ Chill of the Dread Captain (as of C3E073)
+‣ Shard of Rau'shan (as of C3E080)",-
+12,083,"Druid 9, Rogue 3",+4,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",-,17,79 (+4),35,"‣ Max CR 1
+‣ Flying and swimming speed allowed",5 + Mage Hand (2+MH from Arcane Trickster),"4/3/3/3/2/0/0/0/0
+and Armor of Agathys (2nd level) 1x/day",3,2d6,-,"‣ Rogueish Archetype: Arcane Trickster
+‣ Mage Hand Legerdemain",-,-,-,-
+13,091,"Druid 10, Rogue 3",+5,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",-,17,83 (+4),35,"‣ Max CR 1
+‣ Flying and swimming speed allowed",5 + Mage Hand (2+MH from Arcane Trickster),"4/3/3/3/2/1/0/0/0 (see note) 
+and Armor of Agathys (2nd level) 1x/day","3 (Disguise Self, Identify, Shield)",2d6,-,-,‣ Cauterizing Flames (from subclass),-,-,Maximum spell level is 5th; maximum slot level is 6th (upcasts permitted)
+14,103,"Druid 10, Rogue 4",+5,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",Feat: War Caster,17,92 (+9),35,"‣ Max CR 1
+‣ Flying and swimming speed allowed",5 + Mage Hand (2+MH from Arcane Trickster),"4/3/3/3/2/1/0/0/0  (see note)
+and Armor of Agathys (2nd level) 1x/day","4 (Disguise Self, Identify, Shield, Feather Fall)",2d6,-,-,-,-,-,Maximum spell level is 5th; maximum slot level is 6th (upcasts permitted)
+15,111,"Druid 10, Rogue 5",+5,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",-,17,97 (+5),35,"‣ Max CR 1
+‣ Flying and swimming speed allowed",5 + Mage Hand (2+MH from Arcane Trickster),"4/3/3/3/2/1/0/0/0 (see note)
+and Armor of Agathys (2nd level) 1x/day","4 (Disguise Self, Identify, Shield, Feather Fall)",3d6,-,‣ Uncanny Dodge,-,-,-,Maximum spell level is 5th; maximum slot level is 6th (upcasts permitted)
+16 (temporary),119,"Druid 10, Rogue 6",+5,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",-,17,See Level 17,35,"‣ Max CR 1
+‣ Flying and swimming speed allowed",5 + Mage Hand (2+MH from Arcane Trickster),"4/3/3/3/2/1/0/0/0 (see note)
+and Armor of Agathys (2nd level) 1x/day","4 (Disguise Self, Identify, Shield, Feather Fall)",3d6,‣ SKILLS: gain Expertise in two unknown skills (or one skill plus thieves' tools),-,-,-,-,"‣  Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos.
+‣  Maximum spell level is 5th; maximum slot level is 6th (upcasts permitted)"
+17 (temporary),119,"Druid 10, Rogue 7",+6,"STR 7 (-2)
+DEX 14 (+2)
+CON 15 (+2)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",-,17,112 (+15),35,"‣ Max CR 1
+‣ Flying and swimming speed allowed",5 + Mage Hand (2+MH from Arcane Trickster),"4/3/3/3/2/1/0/0/0 (see note)
+and Armor of Agathys (2nd level) 1x/day","5 (Disguise Self, Identify, Shield, Feather Fall, one additional unknown)",4d6,-,‣ Evasion,-,-,-,"‣  Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos.
+‣  Maximum spell level is 5th; maximum slot level is 6th (upcasts permitted)"
+16 (Tag Team at the Teeth),TTT-002,"Druid 10, Rogue 6",+5,"STR 7 (-2)
+ DEX 14 (+2)
+ CON 15 (+2)
+ INT 9 (-1)
+ WIS 20 (+5)
+ CHA 16 (+3)",-,17,Unknown,35,"‣ Max CR 1
+‣ Flying and swimming speed allowed",5 + Mage Hand (2+MH from Arcane Trickster),"4/3/3/3/2/1/0/0/0
+and Armor of Agathys (2nd level) 1x/day","4 (Disguise Self, Identify, Shield, Feather Fall)",3d6,‣ SKILLS: gain Expertise in two unknown skills (or one skill plus thieves' tools),-,-,-,-,"‣ After Matron's boon ended, returned to Level 15 and re-leveled to 16.
+ ‣ Maximum spell level is 5th; maximum slot level is 6th (upcasts permitted)"

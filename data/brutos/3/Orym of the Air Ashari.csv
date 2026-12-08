@@ -1,0 +1,114 @@
+Level,Episode Leveled,Class Balance,Proficiency Bonus,Stats,ASI,AC,HP,Speed,Superiority Dice,Attacks,Maneuvers,New Proficiencies,Other New Fighter Features and Traits,Halfling Features and Traits,Notes
+3,001,Fighter 3,+2,"STR 10 (+0)
+DEX 18 (+4)
+CON 15 (+2)
+INT 13 (+1)
+WIS 15 (+2)
+CHA 11 (+0)",-,18,31,25,"1d6 (Superior Technique), 4d8 (Battle Master)",1/action,"‣ Bait and Switch (Superior Technique)
+‣ Goading Attack, Feinting Attack, Disarming Attack (Battle Master)","‣ LANGUAGES: Common, Halfling
+‣ SKILLS: Acrobatics, History (Expertise), Nature, Perception, Survival
+‣ SAVING THROWS: Strength, Constitution
+‣ TOOLS: Carpenter's Tools","‣ Fighting Style: Superior Technique
+‣ Second Wind
+‣ Action Surge (1/short or long rest)
+‣ Student of War (from Battle Master subclass)
+‣ Combat Superiority (from subclass)","‣ Lucky
+‣ Brave
+‣ Stout Resilience
+‣ Halfling Nimbleness",-
+4,006,Fighter 4,+2,"STR 10 (+0)
+DEX 20 (+5)
+CON 15 (+2)
+INT 13 (+1)
+WIS 15 (+2)
+CHA 11 (+0)",+2 to DEX,19 (+1 from DEX increase),39 (+8),25,"1d6, 4d8",1/action,"‣ Bait and Switch, Goading Attack, Feinting Attack, Disarming Attack",-,-,-,-
+5,012,Fighter 5,+3,"STR 10 (+0)
+DEX 20 (+5)
+CON 15 (+2)
+INT 13 (+1)
+WIS 15 (+2)
+CHA 11 (+0)",-,19,49 (+10),25,"1d6, 4d8",2/action,"‣ Bait and Switch, Goading Attack, Feinting Attack, Disarming Attack",-,-,-,-
+6,022,Fighter 6,+3,"STR 10 (+0)
+DEX 20 (+5)
+CON 15 (+2)
+INT 13 (+1)
+WIS 16 (+3)
+CHA 11 (+0)",FEAT: Observant (+1 to WIS),19,53 (+4),25,"1d6, 4d8",2/action,"‣ Bait and Switch, Goading Attack, Feinting Attack, Disarming Attack",-,-,-,-
+7,032,Fighter 7,+3,"STR 10 (+0)
+DEX 20 (+5)
+CON 15 (+2)
+INT 13 (+1)
+WIS 16 (+3)
+CHA 11 (+0)",-,19,59 (+6),25,"1d6, 5d8",2/action,"‣ Bait and Switch, Goading Attack, Disarming Attack, Trip Attack, Riposte, Pushing Attack",-,‣ Know Your Enemy (from subclass),-,-
+8,042,Fighter 8,+3,"STR 10 (+0)
+DEX 20 (+5)
+CON 15 (+2)
+INT 13 (+1)
+WIS 16 (+3)
+CHA 12 (+1)","FEAT: Skill Expert (+1 to CHA, gain expertise in Perception and proficiency in Persuasion",19,71 (+12),25,"1d6, 5d8",2/action,"‣ Bait and Switch, Goading Attack, Disarming Attack, Trip Attack, Riposte, Pushing Attack",SKILLS: gain Expertise in Perception and and profiency in Persuasion,-,-,-
+9,052,Fighter 9,+4,"STR 10 (+0)
+DEX 20 (+5)
+CON 15 (+2)
+INT 13 (+1)
+WIS 16 (+3)
+CHA 12 (+1)",-,19,83 (+12),25,"1d6, 5d8",2/action,"‣ Bait and Switch, Goading Attack, Disarming Attack, Trip Attack, Riposte, Pushing Attack",-,Indomitable (1/long rest),-,-
+10,064,Fighter 10,+4,"STR 10 (+0)
+DEX 20 (+5)
+CON 15 (+2)
+INT 13 (+1)
+WIS 16 (+3)
+CHA 12 (+1)",-,19,91 (+8),25,"1d6, 5d10 ",2/action,"‣ Bait and Switch, Goading Attack, Disarming Attack, Trip Attack, Riposte, Pushing Attack, Zephran Heart, Undetermined",-,‣ Improved Combat Superiority (from subclass),-,-
+11,074,Fighter 11,+4,"STR 10 (+0)
+DEX 20 (+5)
+CON 15 (+2)
+INT 13 (+1)
+WIS 16 (+3)
+CHA 12 (+1)",-,19,99 (+8),25,"1d6, 5d10 ",3/action,"‣ Bait and Switch, Goading Attack, Disarming Attack, Trip Attack, Riposte, Pushing Attack, Zephran Heart, Unknown",-,-,-,-
+12,083,Fighter 12,+4,"STR 10 (+0)
+DEX 20 (+5)
+CON 15 (+2)
+INT 14 (+2)
+WIS 16 (+3)
+CHA 12 (+1)","‣ FEAT: Tough
+‣ FEAT: Fey Touched (Misty Step, Hex, +1 to INT) (from deal with Nana Morri)",19,130 (+31),25,"1d6, 5d10 ",3/action,"‣ Bait and Switch, Goading Attack, Disarming Attack, Trip Attack, Riposte, Pushing Attack, Zephran Heart, Unknown",-,-,-,-
+13,091,Fighter 13,+5,"STR 10 (+0)
+DEX 20 (+5)
+CON 15 (+2)
+INT 14 (+2)
+WIS 16 (+3)
+CHA 12 (+1)",-,"20/19 (+1 from Ring of Protection, which was then taken off and absorbed in C3E096)","144/146 (+14, with an additional +2 from absoring a Ring of Protection in C3E096)",25,"1d6, 5d10 ",3/action,"‣ Bait and Switch, Goading Attack, Disarming Attack, Trip Attack, Riposte, Pushing Attack, Zephran Heart, Unknown",-,‣ Indomitable (2/long rest),-,-
+14,103,Fighter 14,+5,"STR 10 (+0)
+DEX 20 (+5)
+CON 15 (+2)
+INT 14 (+2)
+WIS 16 (+3)
+CHA 12 (+1)",FEAT: Bountiful Luck,19,155 (+9),25,"1d6, 5d10 ",3/action,"‣ Bait and Switch, Goading Attack, Disarming Attack, Trip Attack, Riposte, Pushing Attack, Zephran Heart, Unknown",-,-,-,-
+15,111,Fighter 15,+5,"STR 10 (+0)
+DEX 22 (+6)
+CON 15 (+2)
+INT 14 (+2)
+WIS 16 (+3)
+CHA 12 (+1)",+2 to DEX (from absorbing Ishta the Summit Blade in C3E112),19/20 (+1 from absorbing Ishta the Summit Blade in C3E112),161 (+6),25,"1d6, 6d10
++ one additional d10 whenever rolling initiative with no superiority dice remaining (due to Relentless)",3/action,"‣ Bait and Switch, Goading Attack, Disarming Attack, Trip Attack, Riposte, Pushing Attack, Zephran Heart, Tactical Assessment, two unknown",-,‣ Relentless (from subclass),-,-
+16 (temporary),119,Fighter 16,+5,"STR 10 (+0)
+DEX 22 (+6)
+CON 15 (+2)
+INT 14 (+2)
+WIS 16 (+3)
+CHA 12 (+1)",FEAT: Fighting Initiate (Dueling),20,See Level 17,25,"1d6, 6d10
++ one additional d10 whenever rolling initiative with no superiority dice remaining",3/action,"‣ Bait and Switch, Goading Attack, Disarming Attack, Trip Attack, Riposte, Pushing Attack, Zephran Heart, Tactical Assessment, two unknown",-,-,-,Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos
+17 (temporary),119,Fighter 17,+6,"STR 10 (+0)
+DEX 22 (+6)
+CON 15 (+2)
+INT 14 (+2)
+WIS 16 (+3)
+CHA 12 (+1)",-,20,"181 (+16 from level up, +4 from ?)",25,"1d6, 6d10
++ one additional d10 whenever rolling initiative with no superiority dice remaining",3/action,"‣ Bait and Switch, Goading Attack, Disarming Attack, Trip Attack, Riposte, Pushing Attack, Zephran Heart, Tactical Assessment, two unknown",-,"‣ Indomitable (3/long rest)
+‣ Action Surge (2/short or long rest)",-,Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos
+16 (Tag Team at the Teeth),TTT-002,Fighter 16,+5,"STR 10 (+0)
+DEX 22 (+6)
+CON 15 (+2)
+INT 14 (+2)
+WIS 16 (+3)
+CHA 12 (+1)",FEAT: Shield Master,20,Unknown,25,"1d6, 6d10
++ one additional d10 whenever rolling initiative with no superiority dice remaining",3/action,"‣ Bait and Switch, Goading Attack, Disarming Attack, Trip Attack, Riposte, Pushing Attack, Zephran Heart, Tactical Assessment, Rally, one unknown",-,-,-,"After Matron's boon ended, returned to Level 15 and re-leveled to 16"

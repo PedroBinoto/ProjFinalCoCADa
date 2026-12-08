@@ -1,0 +1,102 @@
+Level,Episode Leveled,Class Balance,Proficiency Bonus,Stats,ASI,AC,HP,Speed,Rages,Rage Damage,Attacks,New Proficiencies,Other New Barbarian Features and Traits,Earth Genasi Features and Traits,Other New Features,Notes
+3,001,Barbarian 3,+2,"STR 17 (+3)
+DEX 15 (+2)
+CON 17 (+3)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)",-,15,37,30,3/long rest,+2,1/action,"‣ LANGUAGES: Common, Primordial, Marquesian
+‣ SKILLS: Athletics, Intimidation, Sleight of Hand, Stealth
+‣ SAVING THROWS: Strength, Constitution
+‣ TOOLS: Disguise Kit, Thieves' Tools","‣ Unarmored Defense
+‣ Reckless Attack
+‣ Danger Sense
+‣ Fundamental Force (each rage invokes one of four Fundamental Forces) (from Path of Fundamental Chaos subclass)
+‣ Chaos Burst x2/short rest (from subclass)","‣ Earth Walk
+‣ Merge With Stone",-,"Ashton's background is likely Urchin, since it's the clearest match for his known proficiencies."
+4,006,Barbarian 4,+2,"STR 18 (+4)
+DEX 16 (+3)
+CON 17 (+3)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)","+1 to STR
++1 to DEX",16 (+1 due to Unarmored Defense),52 (+15),30,3/long rest,+2,1/action,-,-,-,-,-
+5,012,Barbarian 5,+3,"STR 18 (+4)
+DEX 16 (+3)
+CON 17 (+3)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)",-,16,58 (+6),40 (+10 due to Fast Movement),3/long rest,+2,2/action (+1 due to Extra Attack),-,-,-,-,-
+6,022,Barbarian 6,+3,"STR 18 (+4)
+DEX 16 (+3)
+CON 17 (+3)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)",-,16,65 (+7),40,4/long rest,+2,2/action,-,‣ Fundamental Force Enhancement I (from subclass),-,-,-
+7,032,Barbarian 7,+3,"STR 18 (+4)
+DEX 16 (+3)
+CON 17 (+3)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)",-,16,80 (+15),40,4/long rest,+2,2/action,-,‣ Feral Instinct,-,-,-
+8,042,Barbarian 8,+3,"STR 18 (+4)
+DEX 16 (+3)
+CON 18 (+4)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)","FEAT: Crusher
++1 to CON",16 (see notes),94 (+14),40,4/long rest,+2,2/action,-,-,-,-,"An error was likely made on Ashton's character card here, showing an ASI to CON without adding the accompanying +1 to AC. The next level up does show a +1 to AC, which is likely correcting for this error. "
+9,052,Barbarian 9,+4,"STR 18 (+4)
+DEX 16 (+3)
+CON 18 (+4)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)",-,17 (see notes),105 (+ 11),40,4/long rest,+3,2/action,-,‣ Brutal Critical  (1 additional weapon damage die on a crit),-,-,-
+10,064,Barbarian 10,+4,"STR 18 (+4)
+DEX 16 (+3)
+CON 18 (+4)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)",-,18 (+1 from Ring of Volcanic Flesh),117 (+12),40,4/long rest,+3,,-,"‣ Erratic Defense (when hit with an attack, can use reaction to roll 1d4 and trigger a random effect derived from one of the four Fundamental Forces) (from subclass)",-,-,-
+11,074,Barbarian 11,+4,"STR 18 (+4)
+DEX 16 (+3)
+CON 16 (+3)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)",-2  to CON (due to fire titan shard),17 (-1 due to CON debuff),"113 (+ 7 to 124 before CON debuff, then -11. Net change -4)",40,4/long rest,+3,2/action,-,‣ Relentless Rage,-,‣ Shard of Ka'Mort (as of C3E080),-
+12,083,Barbarian 12,+4,"STR 18 (+4)
+DEX 16 (+3)
+CON 16 (+3)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)",FEAT: Fighting Initiate: Great Weapon Fighting,17,122 (+9),40,5/long rest,+3,2/action,-,-,-,-,-
+13,091,Barbarian 13,+5,"STR 18 (+4)
+DEX 16 (+3)
+CON 16 (+3)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)",-,17/18 (+1 from Ring of Protection as of C3E096),132 (+10),40,5/long rest,+3,2/action,-,‣ Brutal Critical  (+1 die for a total of 2 dice),-,-,-
+14,103,Barbarian 14,+5,"STR 18 (+4)
+DEX 16 (+3)
+CON 16 (+3)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)",-,18,137 (+5),40,5/long rest,+3,2/action,-,‣ Fundamental Force Enhancement II (from subclass),-,-,-
+15,111,Barbarian 15,+5,"STR 18 (+4)
+DEX 18 (+4)
+CON 16 (+3)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)",+2 to DEX (from absorbing Dusk Hunger in C3E112),18/19 (+1 from absorbing Dusk Hunger in C3E112),148 (+11),40,5/long rest,+3,2/action,-,‣ Persistent Rage,-,-,-
+16 (temporary),119,Barbarian 16,+5,"STR 18 (+4)
+DEX 18 (+4)
+CON 16 (+3)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)",FEAT: Tough,19,See Level 17,40,5/long rest,+4,2/action,-,-,-,-,Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos
+17 (temporary),119,Barbarian 17,+6,"STR 18 (+4)
+DEX 18 (+4)
+CON 16 (+3)
+INT 12 (+1)
+WIS 13 (+1)
+CHA 6 (-2)",-,19,"201 (+19, +34 additional from Tough)",40,6/long rest,+4,2/action,-,‣ Brutal Critical  (+1 die for a total of 3 dice),-,-,Part of a temporary two-level boost granted by the Matron of Ravens during the fight against Predathos
+16 (Tag Team at the Teeth),TTT-002,Barbarian 16,+5,Unknown due to unknown feat or ASI,Unknown feat or ASI,Likely 19,Unknown,40,5/long rest,+4,2/action,-,-,-,-,"After Matron's boon ended, returned to Level 15 and re-leveled to 16"

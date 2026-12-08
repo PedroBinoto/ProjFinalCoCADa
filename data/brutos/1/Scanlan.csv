@@ -1,0 +1,37 @@
+Level,Episode Leveled,Class Balance,Proficiency Bonus,Stats,AC,HP,Speed
+10,9,Bard 10,+4,"STR 13 (+1)
+DEX 11 (0)
+CON 15 (+2)
+INT 14 (+2)
+WIS 7 (-2)
+CHA 20 (+5)",14,59,25
+11,18,Bard 11,+4,"STR 13 (+1)
+DEX 11 (0)
+CON 15 (+2)
+INT 14 (+2)
+WIS 7 (-2)
+CHA 20 (+5)",17,66,25
+12,28,Bard 12,+4,"STR 13 (+1)
+DEX 11 (0)
+CON 15 (+2)
+INT 14 (+2)
+WIS 7 (-2)
+CHA 20 (+5)",17,101,25
+13,40,Bard 13,+5,"STR 13 (+1)
+DEX 11 (0)
+CON 15 (+2)
+INT 14 (+2)
+WIS 7 (-2)
+CHA 20 (+5)",16,109,25
+14,55,Bard 14,+5,"STR 13 (+1)
+DEX 11 (0)
+CON 15 (+2)
+INT 14 (+2)
+WIS 7 (-2)
+CHA 20 (+5)",16,119,25
+15,67,Bard 15,+5,"STR 13 (+1)
+DEX 11 (0)
+CON 15 (+2)
+INT 14 (+2)
+WIS 7 (-2)
+CHA 22 (+6)",16,131,25

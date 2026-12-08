@@ -1,0 +1,67 @@
+Level,Episode Leveled,Class Balance,Proficiency Bonus,Stats,AC,HP,Speed
+5,28,Cleric 5,+4,"STR 10 (0)
+DEX 12 (+1)
+CON 16 (+3)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",17,42,30
+6,30,Cleric 6,+4,"STR 10 (0)
+DEX 12 (+1)
+CON 16 (+3)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",17,53,30
+7,41,Cleric 7,+4,"STR 10 (0)
+DEX 12 (+1)
+CON 16 (+3)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",17,62,30
+8,49,Cleric 8,+4,"STR 10 (0)
+DEX 12 (+1)
+CON 16 (+3)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",17,69,30
+9,58,Cleric 9,+4,"STR 10 (0)
+DEX 12 (+1)
+CON 16 (+3)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",18,77,30
+10,76,Cleric 10,+4,"STR 10 (0)
+DEX 12 (+1)
+CON 16 (+3)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",18,87,30
+11,88,Cleric 11,+4,"STR 10 (0)
+DEX 12 (+1)
+CON 16 (+3)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",18,98,30
+12,100,Cleric 12,+4,"STR 10 (0)
+DEX 14 (+2)
+CON 16 (+3)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",19,107,30
+13,108,Cleric 13,+5,"STR 10 (0)
+DEX 14 (+2)
+CON 16 (+3)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",20,115,30
+14,124,Cleric 14,+5,"STR 10 (0)
+DEX 14 (+2)
+CON 16 (+3)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",20,121,30
+15,137,Cleric 15,+5,"STR 10 (0)
+DEX 14 (+2)
+CON 16 (+3)
+INT 9 (-1)
+WIS 20 (+5)
+CHA 16 (+3)",20,128,30
